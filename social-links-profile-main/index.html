@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    @font-face {
+  font-family: 'MyCustomFont';
+  src: url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf) format('woff2'),
+       url('fonts/MyFont.woff') format('woff');
+}
+    body {
+      background-color: #141414;
+      font-family: Arial, sans-serif;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background-color: #1f1f1f;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      width: 320px;
+    }
+
+    .card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .card h2 {
+      margin: 15px 0 5px;
+      font-size: 1.5em;
+    }
+
+    .card p.location {
+      color: #c4f82a;
+      font-size: 0.9em;
+      margin: 5px 0 15px;
+    }
+
+    .card p.bio {
+      color: #ccc;
+      font-size: 0.95em;
+      margin-bottom: 20px;
+    }
+
+    .card a {
+      display: block;
+      background-color: #333;
+      color: white;
+      text-decoration: none;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .card a:hover {
+      background-color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="assets/images/avatar-jessica.jpeg" alt="Profile Picture">
+    <h2>Jessica Randall</h2>
+    <p class="location">London, United Kingdom</p>
+    <p class="bio">"Front-end developer and avid reader."</p>
+    <a href="#">GitHub</a>
+    <a href="#">Frontend Mentor</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">Twitter</a>
+    <a href="#">Instagram</a>
+  </div>
+
+</body>
+</html>
